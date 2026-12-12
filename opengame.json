@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opengame.io/schema/opengame.json",
+  "title": "Starfall Shepherd",
+  "tagline": "auto",
+  "description": "Bend gravity, sling asteroids, and guard the last lantern world from the Void Fleet. A strategy game about weaponising orbits: place gravity wells, chain asteroid explosions, survive waves, and choose upgrades.",
+  "genre": "strategy",
+  "kind": "game",
+  "controls": "auto",
+  "players": "auto"
+}
